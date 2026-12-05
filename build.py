@@ -1,25 +1,27 @@
 # Rebuilds manifest + catalog files from list.json
-import json, os
+# Each item: id (IMDb tt), type (movie/series), name, year, note, row
+import json, os, shutil
+ROWS = [  # (row key, catalog id, name, type)
+  ("watch",   "fouad-movies",   "To Watch - Movies",          "movie"),
+  ("watch",   "fouad-series",   "To Watch - Series",          "series"),
+  ("korean",  "fouad-korean",   "Korean Movies",              "movie"),
+  ("anime",   "fouad-anime",    "Anime",                      "series"),
+  ("thriller","fouad-thriller", "Psychological Thrillers",    "movie"),
+]
 items = json.load(open("list.json"))
 manifest = {
-  "id": "com.fouad.watchlist",
-  "version": "1.0.0",
-  "name": "Fouad Watchlist",
+  "id": "com.fouad.watchlist", "version": "1.1.0", "name": "Fouad Watchlist",
   "description": "My personal to-watch list.",
-  "resources": ["catalog"],
-  "types": ["movie", "series"],
-  "idPrefixes": ["tt"],
-  "catalogs": [
-    {"type": "movie", "id": "fouad-movies", "name": "To Watch - Movies"},
-    {"type": "series", "id": "fouad-series", "name": "To Watch - Series"}
-  ]
+  "resources": ["catalog"], "types": ["movie", "series"], "idPrefixes": ["tt"],
+  "catalogs": [{"type": t, "id": cid, "name": n} for _, cid, n, t in ROWS],
 }
 json.dump(manifest, open("manifest.json", "w"), indent=2)
-os.makedirs("catalog/movie", exist_ok=True); os.makedirs("catalog/series", exist_ok=True)
-for t, cid in [("movie","fouad-movies"),("series","fouad-series")]:
-    metas = [{"id":i["id"],"type":t,"name":i["name"],"releaseInfo":i["year"],
-              "description":i["note"],
-              "poster":f"https://images.metahub.space/poster/medium/{i['id']}/img"}
-             for i in items if i["type"]==t]
-    json.dump({"metas":metas}, open(f"catalog/{t}/{cid}.json","w"), indent=2, ensure_ascii=False)
-print("built", len(items), "titles")
+shutil.rmtree("catalog", ignore_errors=True)
+for row, cid, _, t in ROWS:
+    os.makedirs(f"catalog/{t}", exist_ok=True)
+    metas = [{"id": i["id"], "type": t, "name": i["name"], "releaseInfo": i["year"],
+              "description": i["note"],
+              "poster": f"https://images.metahub.space/poster/medium/{i['id']}/img"}
+             for i in items if i["row"] == row and i["type"] == t]
+    json.dump({"metas": metas}, open(f"catalog/{t}/{cid}.json", "w"), indent=2, ensure_ascii=False)
+    print(f"{cid}: {len(metas)}")

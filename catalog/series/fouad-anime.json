@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt26737616",
+      "type": "series",
+      "name": "Pluto",
+      "releaseInfo": "2023",
+      "description": "A robot detective hunts whoever is killing the world's top robots.",
+      "poster": "https://images.metahub.space/poster/medium/tt26737616/img"
+    },
+    {
+      "id": "tt14115938",
+      "type": "series",
+      "name": "The Eminence in Shadow",
+      "releaseInfo": "2022",
+      "description": "A boy reborn in a fantasy world plays a secret hero in the shadows.",
+      "poster": "https://images.metahub.space/poster/medium/tt14115938/img"
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "releaseInfo": "2020",
+      "description": "A boy swallows a demon's finger and joins a school of sorcerers.",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img"
+    },
+    {
+      "id": "tt13718450",
+      "type": "series",
+      "name": "86 Eighty-Six",
+      "releaseInfo": "2021",
+      "description": "Outcast pilots fight a robot army for a country that hates them.",
+      "poster": "https://images.metahub.space/poster/medium/tt13718450/img"
+    },
+    {
+      "id": "tt12590266",
+      "type": "series",
+      "name": "Cyberpunk: Edgerunners",
+      "releaseInfo": "2022",
+      "description": "A street kid becomes a cyber-enhanced mercenary.",
+      "poster": "https://images.metahub.space/poster/medium/tt12590266/img"
+    },
+    {
+      "id": "tt2425098",
+      "type": "series",
+      "name": "Magi: The Labyrinth of Magic",
+      "releaseInfo": "2012",
+      "description": "Aladdin and friends explore magic dungeons full of treasure.",
+      "poster": "https://images.metahub.space/poster/medium/tt2425098/img"
+    },
+    {
+      "id": "tt4431276",
+      "type": "series",
+      "name": "Magi: Adventure of Sinbad",
+      "releaseInfo": "2016",
+      "description": "Young Sinbad's first adventures before he became king.",
+      "poster": "https://images.metahub.space/poster/medium/tt4431276/img"
+    }
+  ]
+}

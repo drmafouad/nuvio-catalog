@@ -1,8 +1,346 @@
 [
-  {"id":"tt37718411","type":"movie","name":"Murder Report","year":"2025","note":"A psychiatrist confesses to 11 murders and asks a reporter for an interview."},
-  {"id":"tt26225038","type":"series","name":"Death's Game","year":"2023","note":"A man must live and die through 12 different lives to escape his punishment."},
-  {"id":"tt1839683","type":"series","name":"Awake","year":"2012","note":"After a crash, a detective lives in two realities: in one his wife survived, in the other his son."},
-  {"id":"tt14379784","type":"series","name":"The Devil's Hour","year":"2022","note":"A woman wakes at 3:33 every night with visions linked to real murders."},
-  {"id":"tt4643084","type":"series","name":"Counterpart","year":"2017","note":"An office worker meets his double from a parallel world, who is a spy."},
-  {"id":"tt30423279","type":"series","name":"The 8 Show","year":"2024","note":"Eight people earn money for every minute they stay in a strange building."}
+ {
+  "id": "tt37718411",
+  "type": "movie",
+  "name": "Murder Report",
+  "year": "2025",
+  "note": "A psychiatrist confesses to 11 murders and asks a reporter for an interview.",
+  "row": "watch"
+ },
+ {
+  "id": "tt26225038",
+  "type": "series",
+  "name": "Death's Game",
+  "year": "2023",
+  "note": "A man must live and die through 12 different lives to escape his punishment.",
+  "row": "watch"
+ },
+ {
+  "id": "tt1839683",
+  "type": "series",
+  "name": "Awake",
+  "year": "2012",
+  "note": "After a crash, a detective lives in two realities: in one his wife survived, in the other his son.",
+  "row": "watch"
+ },
+ {
+  "id": "tt14379784",
+  "type": "series",
+  "name": "The Devil's Hour",
+  "year": "2022",
+  "note": "A woman wakes at 3:33 every night with visions linked to real murders.",
+  "row": "watch"
+ },
+ {
+  "id": "tt4643084",
+  "type": "series",
+  "name": "Counterpart",
+  "year": "2017",
+  "note": "An office worker meets his double from a parallel world, who is a spy.",
+  "row": "watch"
+ },
+ {
+  "id": "tt30423279",
+  "type": "series",
+  "name": "The 8 Show",
+  "year": "2024",
+  "note": "Eight people earn money for every minute they stay in a strange building.",
+  "row": "watch"
+ },
+ {
+  "id": "tt1582248",
+  "type": "movie",
+  "name": "Puncture",
+  "year": "2011",
+  "note": "A drug-addicted lawyer takes on a big medical company over a needle-stick case.",
+  "row": "watch"
+ },
+ {
+  "id": "tt27846061",
+  "type": "series",
+  "name": "Ludwig",
+  "year": "2024",
+  "note": "A puzzle maker pretends to be his missing twin, a police detective.",
+  "row": "watch"
+ },
+ {
+  "id": "tt10208198",
+  "type": "movie",
+  "name": "The Gangster, the Cop, the Devil",
+  "year": "2019",
+  "note": "A crime boss and a cop team up to catch a serial killer.",
+  "row": "korean"
+ },
+ {
+  "id": "tt1588170",
+  "type": "movie",
+  "name": "I Saw the Devil",
+  "year": "2010",
+  "note": "An agent takes revenge on the serial killer who killed his fiancee.",
+  "row": "korean"
+ },
+ {
+  "id": "tt1606384",
+  "type": "movie",
+  "name": "My Way",
+  "year": "2011",
+  "note": "Two rival runners, one Korean and one Japanese, are forced into WWII.",
+  "row": "korean"
+ },
+ {
+  "id": "tt0468492",
+  "type": "movie",
+  "name": "The Host",
+  "year": "2006",
+  "note": "A monster from the Han River takes a girl; her family goes to save her.",
+  "row": "korean"
+ },
+ {
+  "id": "tt7057496",
+  "type": "movie",
+  "name": "Forgotten",
+  "year": "2017",
+  "note": "A man's kidnapped brother comes back as a different person.",
+  "row": "korean"
+ },
+ {
+  "id": "tt7160070",
+  "type": "movie",
+  "name": "Along with the Gods: The Two Worlds",
+  "year": "2017",
+  "note": "A dead firefighter faces seven trials in the afterlife.",
+  "row": "korean"
+ },
+ {
+  "id": "tt1527788",
+  "type": "movie",
+  "name": "The Man from Nowhere",
+  "year": "2010",
+  "note": "A quiet pawnshop man with a dark past saves a kidnapped girl.",
+  "row": "korean"
+ },
+ {
+  "id": "tt7468056",
+  "type": "movie",
+  "name": "The Outlaws",
+  "year": "2017",
+  "note": "A tough detective cleans up a gang war in Seoul.",
+  "row": "korean"
+ },
+ {
+  "id": "tt1190539",
+  "type": "movie",
+  "name": "The Chaser",
+  "year": "2008",
+  "note": "An ex-cop races to find a missing woman before a killer strikes.",
+  "row": "korean"
+ },
+ {
+  "id": "tt11727052",
+  "type": "movie",
+  "name": "The Closet",
+  "year": "2020",
+  "note": "A father's daughter disappears inside a closet in their new house.",
+  "row": "korean"
+ },
+ {
+  "id": "tt14527836",
+  "type": "movie",
+  "name": "Recalled",
+  "year": "2021",
+  "note": "A woman loses her memory and starts seeing the future.",
+  "row": "korean"
+ },
+ {
+  "id": "tt4016934",
+  "type": "movie",
+  "name": "The Handmaiden",
+  "year": "2016",
+  "note": "A pickpocket becomes maid to a rich heiress as part of a con.",
+  "row": "korean"
+ },
+ {
+  "id": "tt8574252",
+  "type": "movie",
+  "name": "The Witch: Part 1. The Subversion",
+  "year": "2018",
+  "note": "A girl with no memory finds dangerous people from her past.",
+  "row": "korean"
+ },
+ {
+  "id": "tt0293715",
+  "type": "movie",
+  "name": "My Sassy Girl",
+  "year": "2001",
+  "note": "A shy student falls for a wild, unpredictable girl.",
+  "row": "korean"
+ },
+ {
+  "id": "tt6751668",
+  "type": "movie",
+  "name": "Parasite",
+  "year": "2019",
+  "note": "A poor family slowly takes over a rich family's home.",
+  "row": "korean"
+ },
+ {
+  "id": "tt5215952",
+  "type": "movie",
+  "name": "The Wailing",
+  "year": "2016",
+  "note": "A stranger arrives in a village and a strange sickness spreads.",
+  "row": "korean"
+ },
+ {
+  "id": "tt2315152",
+  "type": "movie",
+  "name": "A Werewolf Boy",
+  "year": "2012",
+  "note": "A girl tries to tame a wild boy she finds at her country house.",
+  "row": "korean"
+ },
+ {
+  "id": "tt10620868",
+  "type": "movie",
+  "name": "#Alive",
+  "year": "2020",
+  "note": "A gamer is trapped alone in his flat during a zombie outbreak.",
+  "row": "korean"
+ },
+ {
+  "id": "tt11777040",
+  "type": "movie",
+  "name": "Time to Hunt",
+  "year": "2020",
+  "note": "Three friends rob a casino and are hunted by a killer.",
+  "row": "korean"
+ },
+ {
+  "id": "tt7282468",
+  "type": "movie",
+  "name": "Burning",
+  "year": "2018",
+  "note": "A young man suspects a rich stranger after a girl disappears.",
+  "row": "korean"
+ },
+ {
+  "id": "tt0456912",
+  "type": "movie",
+  "name": "A Bittersweet Life",
+  "year": "2005",
+  "note": "A hitman spares his boss's girlfriend and becomes a target.",
+  "row": "korean"
+ },
+ {
+  "id": "tt6914542",
+  "type": "movie",
+  "name": "The Drug King",
+  "year": "2018",
+  "note": "A small smuggler becomes a big drug lord in 1970s Busan.",
+  "row": "korean"
+ },
+ {
+  "id": "tt26737616",
+  "type": "series",
+  "name": "Pluto",
+  "year": "2023",
+  "note": "A robot detective hunts whoever is killing the world's top robots.",
+  "row": "anime"
+ },
+ {
+  "id": "tt14115938",
+  "type": "series",
+  "name": "The Eminence in Shadow",
+  "year": "2022",
+  "note": "A boy reborn in a fantasy world plays a secret hero in the shadows.",
+  "row": "anime"
+ },
+ {
+  "id": "tt12343534",
+  "type": "series",
+  "name": "Jujutsu Kaisen",
+  "year": "2020",
+  "note": "A boy swallows a demon's finger and joins a school of sorcerers.",
+  "row": "anime"
+ },
+ {
+  "id": "tt13718450",
+  "type": "series",
+  "name": "86 Eighty-Six",
+  "year": "2021",
+  "note": "Outcast pilots fight a robot army for a country that hates them.",
+  "row": "anime"
+ },
+ {
+  "id": "tt12590266",
+  "type": "series",
+  "name": "Cyberpunk: Edgerunners",
+  "year": "2022",
+  "note": "A street kid becomes a cyber-enhanced mercenary.",
+  "row": "anime"
+ },
+ {
+  "id": "tt2425098",
+  "type": "series",
+  "name": "Magi: The Labyrinth of Magic",
+  "year": "2012",
+  "note": "Aladdin and friends explore magic dungeons full of treasure.",
+  "row": "anime"
+ },
+ {
+  "id": "tt4431276",
+  "type": "series",
+  "name": "Magi: Adventure of Sinbad",
+  "year": "2016",
+  "note": "Young Sinbad's first adventures before he became king.",
+  "row": "anime"
+ },
+ {
+  "id": "tt2400463",
+  "type": "movie",
+  "name": "The Invitation",
+  "year": "2015",
+  "note": "A man at his ex-wife's dinner party feels something is very wrong.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt5638642",
+  "type": "movie",
+  "name": "The Ritual",
+  "year": "2017",
+  "note": "Four friends hiking in Sweden are hunted by something in the woods.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt0363988",
+  "type": "movie",
+  "name": "Secret Window",
+  "year": "2004",
+  "note": "A writer is stalked by a man who says he stole his story.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt2980592",
+  "type": "movie",
+  "name": "The Guest",
+  "year": "2014",
+  "note": "A soldier visits a dead friend's family, then people start dying.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt5022702",
+  "type": "movie",
+  "name": "Hush",
+  "year": "2016",
+  "note": "A deaf writer living alone fights a masked killer.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt3748172",
+  "type": "movie",
+  "name": "Gerald's Game",
+  "year": "2017",
+  "note": "A woman is left handcuffed to a bed after her husband dies.",
+  "row": "thriller"
+ }
 ]
