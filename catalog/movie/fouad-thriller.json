@@ -135,6 +135,38 @@
       "releaseInfo": "2003",
       "description": "A woman wakes from a coma and hunts the assassins who betrayed her.",
       "poster": "https://images.metahub.space/poster/medium/tt0266697/img"
+    },
+    {
+      "id": "tt10229558",
+      "type": "movie",
+      "name": "The Dark and the Wicked",
+      "releaseInfo": "2020",
+      "description": "Thriller",
+      "poster": "https://images.metahub.space/poster/medium/tt10229558/img"
+    },
+    {
+      "id": "tt11833408",
+      "type": "movie",
+      "name": "The Minute You Wake Up Dead",
+      "releaseInfo": "2022",
+      "description": "Thriller",
+      "poster": "https://images.metahub.space/poster/medium/tt11833408/img"
+    },
+    {
+      "id": "tt15010692",
+      "type": "movie",
+      "name": "The Damned",
+      "releaseInfo": "2024",
+      "description": "Thriller",
+      "poster": "https://images.metahub.space/poster/medium/tt15010692/img"
+    },
+    {
+      "id": "tt18412256",
+      "type": "movie",
+      "name": "Alien: Romulus",
+      "releaseInfo": "2024",
+      "description": "Thriller",
+      "poster": "https://images.metahub.space/poster/medium/tt18412256/img"
     }
   ]
 }
