@@ -1,0 +1,28 @@
+{
+  "id": "com.fouad.watchlist",
+  "version": "1.0.0",
+  "name": "Fouad Watchlist",
+  "description": "My personal to-watch list.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "fouad-movies",
+      "name": "To Watch - Movies"
+    },
+    {
+      "type": "series",
+      "id": "fouad-series",
+      "name": "To Watch - Series"
+    }
+  ]
+}

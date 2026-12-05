@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "tt26225038",
+      "type": "series",
+      "name": "Death's Game",
+      "releaseInfo": "2023",
+      "description": "A man must live and die through 12 different lives to escape his punishment.",
+      "poster": "https://images.metahub.space/poster/medium/tt26225038/img"
+    },
+    {
+      "id": "tt1839683",
+      "type": "series",
+      "name": "Awake",
+      "releaseInfo": "2012",
+      "description": "After a crash, a detective lives in two realities: in one his wife survived, in the other his son.",
+      "poster": "https://images.metahub.space/poster/medium/tt1839683/img"
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "releaseInfo": "2022",
+      "description": "A woman wakes at 3:33 every night with visions linked to real murders.",
+      "poster": "https://images.metahub.space/poster/medium/tt14379784/img"
+    },
+    {
+      "id": "tt4643084",
+      "type": "series",
+      "name": "Counterpart",
+      "releaseInfo": "2017",
+      "description": "An office worker meets his double from a parallel world, who is a spy.",
+      "poster": "https://images.metahub.space/poster/medium/tt4643084/img"
+    },
+    {
+      "id": "tt30423279",
+      "type": "series",
+      "name": "The 8 Show",
+      "releaseInfo": "2024",
+      "description": "Eight people earn money for every minute they stay in a strange building.",
+      "poster": "https://images.metahub.space/poster/medium/tt30423279/img"
+    }
+  ]
+}
