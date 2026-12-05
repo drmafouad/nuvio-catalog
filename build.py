@@ -11,7 +11,7 @@ ROWS = [  # (row key, catalog id, name, type)
 ]
 items = json.load(open("list.json"))
 manifest = {
-  "id": "com.fouad.watchlist", "version":"1.3.0", "name": "Fouad Watchlist",
+  "id": "com.fouad.watchlist", "version":"1.3.1", "name": "Fouad Watchlist",
   "description": "My personal to-watch list.",
   "resources": ["catalog"], "types": ["movie", "series"], "idPrefixes": ["tt"],
   "catalogs": [{"type": t, "id": cid, "name": n} for _, cid, n, t in ROWS],

@@ -71,6 +71,14 @@
       "releaseInfo": "2021",
       "description": "Fantasy series",
       "poster": "https://images.metahub.space/poster/medium/tt2403776/img"
+    },
+    {
+      "id": "tt38336631",
+      "type": "series",
+      "name": "The Blue Road",
+      "releaseInfo": "2026",
+      "description": "Korean-Japanese crime thriller (Netflix, 8 eps)",
+      "poster": "https://images.metahub.space/poster/medium/tt38336631/img"
     }
   ]
 }
