@@ -47,6 +47,22 @@
       "releaseInfo": "2024",
       "description": "A puzzle maker pretends to be his missing twin, a police detective.",
       "poster": "https://images.metahub.space/poster/medium/tt27846061/img"
+    },
+    {
+      "id": "tt2618986",
+      "type": "series",
+      "name": "Wayward Pines",
+      "releaseInfo": "2015",
+      "description": "An agent is trapped in a perfect small town no one can leave.",
+      "poster": "https://images.metahub.space/poster/medium/tt2618986/img"
+    },
+    {
+      "id": "tt9184982",
+      "type": "series",
+      "name": "Tribes of Europa",
+      "releaseInfo": "2021",
+      "description": "Three siblings fight to survive in a broken, tribal Europe of 2074.",
+      "poster": "https://images.metahub.space/poster/medium/tt9184982/img"
     }
   ]
 }

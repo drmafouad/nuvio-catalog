@@ -342,5 +342,421 @@
   "year": "2017",
   "note": "A woman is left handcuffed to a bed after her husband dies.",
   "row": "thriller"
+ },
+ {
+  "id": "tt27881925",
+  "type": "movie",
+  "name": "100 Yards",
+  "year": "2023",
+  "note": "Two rival heirs fight over a martial arts school in 1920s Tianjin.",
+  "row": "watch"
+ },
+ {
+  "id": "tt2618986",
+  "type": "series",
+  "name": "Wayward Pines",
+  "year": "2015",
+  "note": "An agent is trapped in a perfect small town no one can leave.",
+  "row": "watch"
+ },
+ {
+  "id": "tt9184982",
+  "type": "series",
+  "name": "Tribes of Europa",
+  "year": "2021",
+  "note": "Three siblings fight to survive in a broken, tribal Europe of 2074.",
+  "row": "watch"
+ },
+ {
+  "id": "tt6931414",
+  "type": "movie",
+  "name": "The Great Battle",
+  "year": "2018",
+  "note": "A Korean fortress holds out for 88 days against a huge Tang army.",
+  "row": "korean"
+ },
+ {
+  "id": "tt0364569",
+  "type": "movie",
+  "name": "Oldboy",
+  "year": "2003",
+  "note": "A man locked up for 15 years has 5 days to find who did it.",
+  "row": "korean"
+ },
+ {
+  "id": "tt6195094",
+  "type": "movie",
+  "name": "Incident in a Ghostland",
+  "year": "2018",
+  "note": "Years after a home attack, two sisters return to the house.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt22687790",
+  "type": "movie",
+  "name": "A Haunting in Venice",
+  "year": "2023",
+  "note": "Poirot investigates a murder at a seance in a haunted palace.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt3467412",
+  "type": "movie",
+  "name": "Extinction",
+  "year": "2015",
+  "note": "Survivors in a snowy town find the monsters have come back stronger.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt2106476",
+  "type": "movie",
+  "name": "The Hunt",
+  "year": "2012",
+  "note": "A kind teacher's life falls apart after a child's false accusation.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt1392214",
+  "type": "movie",
+  "name": "Prisoners",
+  "year": "2013",
+  "note": "A father takes the law into his own hands to find his missing girl.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt4550098",
+  "type": "movie",
+  "name": "Nocturnal Animals",
+  "year": "2016",
+  "note": "A woman reads her ex-husband's violent novel and sees her past.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt4178092",
+  "type": "movie",
+  "name": "The Gift",
+  "year": "2015",
+  "note": "An old school friend's gifts uncover a married man's dark past.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt0209144",
+  "type": "movie",
+  "name": "Memento",
+  "year": "2000",
+  "note": "A man with no short-term memory hunts his wife's killer.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt0434409",
+  "type": "movie",
+  "name": "V for Vendetta",
+  "year": "2005",
+  "note": "A masked rebel fights a cruel future government in London.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt0419677",
+  "type": "movie",
+  "name": "Dead Man's Shoes",
+  "year": "2004",
+  "note": "An ex-soldier returns home to punish those who hurt his brother.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt0266697",
+  "type": "movie",
+  "name": "Kill Bill: Vol. 1",
+  "year": "2003",
+  "note": "A woman wakes from a coma and hunts the assassins who betrayed her.",
+  "row": "thriller"
+ },
+ {
+  "id": "tt0094625",
+  "type": "movie",
+  "name": "Akira",
+  "year": "1988",
+  "note": "A biker gang member gains terrifying powers in Neo-Tokyo.",
+  "row": "animemovie"
+ },
+ {
+  "id": "tt0245429",
+  "type": "movie",
+  "name": "Spirited Away",
+  "year": "2001",
+  "note": "A girl must save her parents in a magical spirit world.",
+  "row": "animemovie"
+ },
+ {
+  "id": "tt5311514",
+  "type": "movie",
+  "name": "Your Name",
+  "year": "2016",
+  "note": "A boy and girl mysteriously swap bodies across Japan.",
+  "row": "animemovie"
+ },
+ {
+  "id": "tt13444580",
+  "type": "series",
+  "name": "Battle Game in 5 Seconds",
+  "year": "2021",
+  "note": "A smart student is forced into battles with special powers.",
+  "row": "anime"
+ },
+ {
+  "id": "tt8788458",
+  "type": "series",
+  "name": "The Promised Neverland",
+  "year": "2019",
+  "note": "Orphans discover the dark truth about their perfect home.",
+  "row": "anime"
+ },
+ {
+  "id": "tt5897304",
+  "type": "series",
+  "name": "Mob Psycho 100",
+  "year": "2016",
+  "note": "A shy boy with huge psychic power tries to live normally.",
+  "row": "anime"
+ },
+ {
+  "id": "tt9335498",
+  "type": "series",
+  "name": "Demon Slayer",
+  "year": "2019",
+  "note": "A boy hunts demons to cure his sister, who became one.",
+  "row": "anime"
+ },
+ {
+  "id": "tt9304350",
+  "type": "series",
+  "name": "Fruits Basket",
+  "year": "2019",
+  "note": "A girl learns a family's curse turns them into zodiac animals.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0988818",
+  "type": "series",
+  "name": "Gintama",
+  "year": "2006",
+  "note": "Comedy and action with a lazy samurai in an alien-ruled Japan.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0994314",
+  "type": "series",
+  "name": "Code Geass",
+  "year": "2006",
+  "note": "An exiled prince gains the power of command and starts a rebellion.",
+  "row": "anime"
+ },
+ {
+  "id": "tt2098220",
+  "type": "series",
+  "name": "Hunter x Hunter",
+  "year": "2011",
+  "note": "A boy becomes a Hunter to find his missing father.",
+  "row": "anime"
+ },
+ {
+  "id": "tt5626028",
+  "type": "series",
+  "name": "My Hero Academia",
+  "year": "2016",
+  "note": "A powerless boy inherits the power of the greatest hero.",
+  "row": "anime"
+ },
+ {
+  "id": "tt1910272",
+  "type": "series",
+  "name": "Steins;Gate",
+  "year": "2011",
+  "note": "A self-made scientist finds a way to send messages to the past.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0121220",
+  "type": "series",
+  "name": "Dragon Ball Z",
+  "year": "1989",
+  "note": "Goku and friends defend Earth from powerful enemies.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0213338",
+  "type": "series",
+  "name": "Cowboy Bebop",
+  "year": "1998",
+  "note": "Bounty hunters travel through space in 2071.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0112159",
+  "type": "series",
+  "name": "Neon Genesis Evangelion",
+  "year": "1995",
+  "note": "Teens pilot giant robots against mysterious Angels.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0877057",
+  "type": "series",
+  "name": "Death Note",
+  "year": "2006",
+  "note": "A student finds a notebook that kills anyone whose name is written in it.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0388629",
+  "type": "series",
+  "name": "One Piece",
+  "year": "1999",
+  "note": "Luffy and his crew sail to find the greatest treasure.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0409591",
+  "type": "series",
+  "name": "Naruto",
+  "year": "2002",
+  "note": "A lonely ninja boy dreams of becoming the village leader.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0988824",
+  "type": "series",
+  "name": "Naruto Shippuden",
+  "year": "2007",
+  "note": "Naruto, older and stronger, faces the Akatsuki.",
+  "row": "anime"
+ },
+ {
+  "id": "tt2560140",
+  "type": "series",
+  "name": "Attack on Titan",
+  "year": "2013",
+  "note": "Humanity fights giant man-eating Titans from behind walls.",
+  "row": "anime"
+ },
+ {
+  "id": "tt1355642",
+  "type": "series",
+  "name": "Fullmetal Alchemist: Brotherhood",
+  "year": "2009",
+  "note": "Two brothers seek the Philosopher's Stone to fix their bodies.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0318871",
+  "type": "series",
+  "name": "Berserk",
+  "year": "1997",
+  "note": "A lone swordsman joins a band of mercenaries led by an ambitious leader.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0495212",
+  "type": "series",
+  "name": "Hellsing Ultimate",
+  "year": "2006",
+  "note": "A secret group uses a powerful vampire to fight monsters.",
+  "row": "anime"
+ },
+ {
+  "id": "tt9458304",
+  "type": "series",
+  "name": "Dororo",
+  "year": "2019",
+  "note": "A young man takes back body parts stolen from him by demons.",
+  "row": "anime"
+ },
+ {
+  "id": "tt7222086",
+  "type": "series",
+  "name": "Made in Abyss",
+  "year": "2017",
+  "note": "A girl descends into a deadly giant pit to find her mother.",
+  "row": "anime"
+ },
+ {
+  "id": "tt13616990",
+  "type": "series",
+  "name": "Chainsaw Man",
+  "year": "2022",
+  "note": "A poor boy merges with his chainsaw devil dog to hunt devils.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0985344",
+  "type": "series",
+  "name": "Claymore",
+  "year": "2007",
+  "note": "Half-demon women warriors hunt demons that eat humans.",
+  "row": "anime"
+ },
+ {
+  "id": "tt3741634",
+  "type": "series",
+  "name": "Tokyo Ghoul",
+  "year": "2014",
+  "note": "A student becomes half-ghoul and must eat humans to survive.",
+  "row": "anime"
+ },
+ {
+  "id": "tt7326322",
+  "type": "series",
+  "name": "The Ancient Magus' Bride",
+  "year": "2017",
+  "note": "A lonely girl becomes the apprentice of a strange mage.",
+  "row": "anime"
+ },
+ {
+  "id": "tt5537534",
+  "type": "series",
+  "name": "Ajin: Demi-Human",
+  "year": "2016",
+  "note": "A student learns he cannot die and is hunted by the government.",
+  "row": "anime"
+ },
+ {
+  "id": "tt2051178",
+  "type": "series",
+  "name": "Fate/Zero",
+  "year": "2011",
+  "note": "Seven mages and their heroic spirits fight for the Holy Grail.",
+  "row": "anime"
+ },
+ {
+  "id": "tt0488477",
+  "type": "series",
+  "name": "xxxHOLiC",
+  "year": "2006",
+  "note": "A boy who sees spirits works for a witch who grants wishes.",
+  "row": "anime"
+ },
+ {
+  "id": "tt30089363",
+  "type": "series",
+  "name": "The Witch and the Beast",
+  "year": "2024",
+  "note": "A witch and a cursed beast-man hunt evil witches.",
+  "row": "anime"
+ },
+ {
+  "id": "tt2309320",
+  "type": "series",
+  "name": "From the New World",
+  "year": "2012",
+  "note": "In a far future village, kids with psychic powers learn dark secrets.",
+  "row": "anime"
+ },
+ {
+  "id": "tt3981902",
+  "type": "series",
+  "name": "Yuki Yuna Is a Hero",
+  "year": "2014",
+  "note": "Middle-school girls become magical heroes to protect the world.",
+  "row": "anime"
  }
 ]

@@ -6,11 +6,12 @@ ROWS = [  # (row key, catalog id, name, type)
   ("watch",   "fouad-series",   "To Watch - Series",          "series"),
   ("korean",  "fouad-korean",   "Korean Movies",              "movie"),
   ("anime",   "fouad-anime",    "Anime",                      "series"),
-  ("thriller","fouad-thriller", "Psychological Thrillers",    "movie"),
+  ("thriller","fouad-thriller", "Thrillers",                  "movie"),
+  ("animemovie","fouad-animemovies","Anime Movies",            "movie"),
 ]
 items = json.load(open("list.json"))
 manifest = {
-  "id": "com.fouad.watchlist", "version": "1.1.0", "name": "Fouad Watchlist",
+  "id": "com.fouad.watchlist", "version": "1.2.0", "name": "Fouad Watchlist",
   "description": "My personal to-watch list.",
   "resources": ["catalog"], "types": ["movie", "series"], "idPrefixes": ["tt"],
   "catalogs": [{"type": t, "id": cid, "name": n} for _, cid, n, t in ROWS],

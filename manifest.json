@@ -1,6 +1,6 @@
 {
   "id": "com.fouad.watchlist",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Fouad Watchlist",
   "description": "My personal to-watch list.",
   "resources": [
@@ -37,7 +37,12 @@
     {
       "type": "movie",
       "id": "fouad-thriller",
-      "name": "Psychological Thrillers"
+      "name": "Thrillers"
+    },
+    {
+      "type": "movie",
+      "id": "fouad-animemovies",
+      "name": "Anime Movies"
     }
   ]
 }

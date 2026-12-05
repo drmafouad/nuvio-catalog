@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "releaseInfo": "1988",
+      "description": "A biker gang member gains terrifying powers in Neo-Tokyo.",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img"
+    },
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "releaseInfo": "2001",
+      "description": "A girl must save her parents in a magical spirit world.",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img"
+    },
+    {
+      "id": "tt5311514",
+      "type": "movie",
+      "name": "Your Name",
+      "releaseInfo": "2016",
+      "description": "A boy and girl mysteriously swap bodies across Japan.",
+      "poster": "https://images.metahub.space/poster/medium/tt5311514/img"
+    }
+  ]
+}
