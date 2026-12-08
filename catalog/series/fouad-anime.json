@@ -615,6 +615,22 @@
       "releaseInfo": "2025",
       "description": "Anime",
       "poster": "https://images.metahub.space/poster/medium/tt36836504/img"
+    },
+    {
+      "id": "tt39122769",
+      "type": "series",
+      "name": "Marriagetoxin",
+      "releaseInfo": "2026",
+      "description": "Assassin looking for a bride (Bones, 13 eps)",
+      "poster": "https://images.metahub.space/poster/medium/tt39122769/img"
+    },
+    {
+      "id": "tt41153966",
+      "type": "series",
+      "name": "The Vermilion Mask",
+      "releaseInfo": "2026",
+      "description": "Masks that grant power — airing now",
+      "poster": "https://images.metahub.space/poster/medium/tt41153966/img"
     }
   ]
 }

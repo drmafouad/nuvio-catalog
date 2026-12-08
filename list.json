@@ -1182,5 +1182,21 @@
     "year": "2026",
     "note": "Korean-Japanese crime thriller (Netflix, 8 eps)",
     "row": "watch"
+  },
+  {
+    "id": "tt39122769",
+    "type": "series",
+    "name": "Marriagetoxin",
+    "year": "2026",
+    "note": "Assassin looking for a bride (Bones, 13 eps)",
+    "row": "anime"
+  },
+  {
+    "id": "tt41153966",
+    "type": "series",
+    "name": "The Vermilion Mask",
+    "year": "2026",
+    "note": "Masks that grant power — airing now",
+    "row": "anime"
   }
 ]
