@@ -631,6 +631,78 @@
       "releaseInfo": "2026",
       "description": "Masks that grant power — airing now",
       "poster": "https://images.metahub.space/poster/medium/tt41153966/img"
+    },
+    {
+      "id": "tt14134550",
+      "type": "series",
+      "name": "Odd Taxi",
+      "releaseInfo": "2021",
+      "description": "Thriller / mystery",
+      "poster": "https://images.metahub.space/poster/medium/tt14134550/img"
+    },
+    {
+      "id": "tt0423731",
+      "type": "series",
+      "name": "Samurai Champloo",
+      "releaseInfo": "2004",
+      "description": "Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0423731/img"
+    },
+    {
+      "id": "tt2016670",
+      "type": "series",
+      "name": "Shiki",
+      "releaseInfo": "2010",
+      "description": "Horror",
+      "poster": "https://images.metahub.space/poster/medium/tt2016670/img"
+    },
+    {
+      "id": "tt2176165",
+      "type": "series",
+      "name": "Another",
+      "releaseInfo": "2012",
+      "description": "Horror",
+      "poster": "https://images.metahub.space/poster/medium/tt2176165/img"
+    },
+    {
+      "id": "tt7814574",
+      "type": "series",
+      "name": "Junji Ito Collection",
+      "releaseInfo": "2018",
+      "description": "Horror",
+      "poster": "https://images.metahub.space/poster/medium/tt7814574/img"
+    },
+    {
+      "id": "tt5607616",
+      "type": "series",
+      "name": "Re:Zero",
+      "releaseInfo": "2016",
+      "description": "Isekai",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img"
+    },
+    {
+      "id": "tt13293588",
+      "type": "series",
+      "name": "Mushoku Tensei",
+      "releaseInfo": "2021",
+      "description": "Isekai",
+      "poster": "https://images.metahub.space/poster/medium/tt13293588/img"
+    },
+    {
+      "id": "tt5370118",
+      "type": "series",
+      "name": "Konosuba",
+      "releaseInfo": "2016",
+      "description": "Isekai",
+      "poster": "https://images.metahub.space/poster/medium/tt5370118/img"
+    },
+    {
+      "id": "tt0327386",
+      "type": "series",
+      "name": "The Twelve Kingdoms",
+      "releaseInfo": "2002",
+      "description": "Isekai",
+      "poster": "https://images.metahub.space/poster/medium/tt0327386/img"
     }
   ]
 }

@@ -1198,5 +1198,77 @@
     "year": "2026",
     "note": "Masks that grant power — airing now",
     "row": "anime"
+  },
+  {
+    "id": "tt14134550",
+    "type": "series",
+    "name": "Odd Taxi",
+    "year": "2021",
+    "note": "Thriller / mystery",
+    "row": "anime"
+  },
+  {
+    "id": "tt0423731",
+    "type": "series",
+    "name": "Samurai Champloo",
+    "year": "2004",
+    "note": "Adventure",
+    "row": "anime"
+  },
+  {
+    "id": "tt2016670",
+    "type": "series",
+    "name": "Shiki",
+    "year": "2010",
+    "note": "Horror",
+    "row": "anime"
+  },
+  {
+    "id": "tt2176165",
+    "type": "series",
+    "name": "Another",
+    "year": "2012",
+    "note": "Horror",
+    "row": "anime"
+  },
+  {
+    "id": "tt7814574",
+    "type": "series",
+    "name": "Junji Ito Collection",
+    "year": "2018",
+    "note": "Horror",
+    "row": "anime"
+  },
+  {
+    "id": "tt5607616",
+    "type": "series",
+    "name": "Re:Zero",
+    "year": "2016",
+    "note": "Isekai",
+    "row": "anime"
+  },
+  {
+    "id": "tt13293588",
+    "type": "series",
+    "name": "Mushoku Tensei",
+    "year": "2021",
+    "note": "Isekai",
+    "row": "anime"
+  },
+  {
+    "id": "tt5370118",
+    "type": "series",
+    "name": "Konosuba",
+    "year": "2016",
+    "note": "Isekai",
+    "row": "anime"
+  },
+  {
+    "id": "tt0327386",
+    "type": "series",
+    "name": "The Twelve Kingdoms",
+    "year": "2002",
+    "note": "Isekai",
+    "row": "anime"
   }
 ]
